@@ -1,5 +1,7 @@
 # DualPlay
 
+**[Download DualPlay for Windows](https://github.com/wfgrena-droid/dualplay/releases/latest)**
+
 [Русский README](README.ru.md)
 
 DualPlay is a Windows 11 app for sharing one PC across two displays. Play a game on one screen while another person watches a video or uses a browser on the other. When a shared window needs input, bring it back, interact with it, and return focus to the game.
