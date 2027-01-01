@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+         xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+         xmlns:uap5="http://schemas.microsoft.com/appx/manifest/uap/windows10/5"
+         xmlns:uap11="http://schemas.microsoft.com/appx/manifest/uap/windows10/11"
+         xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+         IgnorableNamespaces="uap uap5 uap11 rescap">
+  <Identity Name="DualPlay.Desktop" Publisher="CN=DualPlay Local" Version="0.7.1.0" ProcessorArchitecture="x64"/>
+  <Properties><DisplayName>DualPlay</DisplayName><PublisherDisplayName>DualPlay</PublisherDisplayName><Logo>PackageAssets\StoreLogo.png</Logo></Properties>
+  <Dependencies><TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.22000.0" MaxVersionTested="10.0.26100.0"/></Dependencies>
+  <Resources><Resource Language="en-US"/><Resource Language="ru-RU"/></Resources>
+  <Applications>
+    <Application Id="DualPlay" Executable="DualPlay.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="DualPlay" Description="Display management and local window sharing"
+                         Square150x150Logo="PackageAssets\Square150.png" Square44x44Logo="PackageAssets\Square44.png" BackgroundColor="#101219"/>
+      <Extensions>
+        <uap5:Extension Category="windows.startupTask" Executable="DualPlay.exe" EntryPoint="Windows.FullTrustApplication">
+          <uap5:StartupTask TaskId="DualPlayStartup" Enabled="false" DisplayName="DualPlay"/>
+        </uap5:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust"/>
+    <uap11:Capability Name="graphicsCaptureWithoutBorder"/>
+  </Capabilities>
+</Package>

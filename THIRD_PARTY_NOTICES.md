@@ -1,0 +1,11 @@
+# Third-party notices
+
+| Component | Use | Licensing and distribution |
+| --- | --- | --- |
+| [.NET runtime](https://github.com/dotnet/runtime) and [WPF](https://github.com/dotnet/wpf) | Desktop interface and self-contained runtime | MIT-licensed projects with additional third-party notices. The SDK-provided runtime notices are distributed with self-contained builds. |
+| [Windows SDK](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads) and [C++/WinRT](https://github.com/microsoft/cppwinrt) | Windows APIs and SDK-generated projections | C++/WinRT is MIT-licensed. Install the Windows SDK and the MSVC toolchain separately and follow their license and redistribution terms. |
+| [Windows SDK .NET projection](https://www.nuget.org/packages/Microsoft.Windows.SDK.NET.Ref/10.0.19041.57) and [C#/WinRT](https://github.com/microsoft/CsWinRT) | Windows package identity and startup task | Microsoft permits distribution of the unmodified projection binaries with an application under the [Windows SDK redistributable terms](https://learn.microsoft.com/en-us/legal/windows-sdk/redist#microsoftwindowssdknetref). See [Windows SDK terms](licenses/Windows-SDK.rtf) and the [C#/WinRT MIT license](licenses/CsWinRT.txt). |
+| [Inno Setup](https://jrsoftware.org/isinfo.php) | Optional Windows installer creation | An external build tool subject to its own license and any applicable commercial terms. The compiler itself is excluded from DualPlay. |
+| [mpv](https://github.com/mpv-player/mpv/blob/master/Copyright) and [mpv.net](https://github.com/mpvnet-player/mpv.net) | Optional video idle background through a locally installed libmpv | mpv is GPL-2.0-or-later by default, with an LGPL-2.1-or-later build option. Individual builds and dependencies may have additional terms. DualPlay neither embeds nor redistributes a player executable or libmpv binary. Anyone distributing a combined bundle should review the exact binary and its license obligations. |
+
+The MIT license covers original DualPlay code. Developer builds may use separate user media to exercise the video background feature. Neither those recordings nor the older CC BY-SA fireplace adaptation are part of this source distribution or its releases.
